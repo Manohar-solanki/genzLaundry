@@ -623,6 +623,55 @@ section[id] {
   color: #EF4444;
 }
 
+.hero-sameday-tag {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1.5px solid rgba(245, 158, 11, 0.45);
+  color: #0B3A8F;
+  font-weight: 800;
+  box-shadow: 0 4px 18px rgba(245, 158, 11, 0.16), 0 2px 8px rgba(11, 58, 143, 0.08);
+}
+
+.hero-sameday-tag i {
+  color: #F59E0B !important;
+  font-size: 0.95rem;
+  filter: drop-shadow(0 0 5px rgba(245, 158, 11, 0.5));
+}
+
+.hero-promise-callout {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(14px) saturate(180%);
+  -webkit-backdrop-filter: blur(14px) saturate(180%);
+  border: 1.5px solid rgba(37, 99, 235, 0.22);
+  color: #1E293B;
+  padding: 8px 18px;
+  border-radius: var(--radius-pill);
+  font-size: 0.85rem;
+  box-shadow: 0 4px 16px rgba(11, 58, 143, 0.08);
+  margin-bottom: 16px;
+  max-width: 100%;
+}
+
+.hero-promise-callout .promise-q {
+  color: #0B3A8F;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.hero-promise-callout .promise-a {
+  color: #047857;
+  font-weight: 800;
+  background: #ECFDF5;
+  padding: 3px 10px;
+  border-radius: 9999px;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
 .hero-live-status {
   display: inline-flex;
   align-items: center;
@@ -2476,15 +2525,21 @@ section[id] {
     margin-bottom: 12px;
   }
   .hero-location-tag,
-  .hero-live-status {
+  .hero-live-status,
+  .hero-promise-callout {
     font-size: 0.74rem;
     padding: 6px 14px;
-    background: rgba(255, 255, 255, 0.65);
+    background: rgba(255, 255, 255, 0.88);
     backdrop-filter: blur(14px) saturate(180%);
     -webkit-backdrop-filter: blur(14px) saturate(180%);
     box-shadow: 0 4px 14px rgba(11, 58, 143, 0.06);
     border: 1px solid rgba(255, 255, 255, 0.85);
     border-radius: 9999px;
+  }
+  .hero-promise-callout {
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+    gap: 6px;
   }
   .hero-title {
     font-size: clamp(1.52rem, 5.8vw, 2.05rem);
@@ -7643,7 +7698,8 @@ html, body {
   }
 
   .hero-location-tag,
-  .hero-live-status {
+  .hero-live-status,
+  .hero-promise-callout {
     max-width: 100% !important;
     box-sizing: border-box !important;
     font-size: 0.74rem !important;
