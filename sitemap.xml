@@ -22,6 +22,12 @@
 
   <!-- ── Primary Service Pages (highest SEO value) ── -->
   <url>
+    <loc>https://genzlaundry.com/same-day-express-laundry-jodhpur.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>https://genzlaundry.com/laundry-service-jodhpur</loc>
     <lastmod>2026-06-09</lastmod>
     <changefreq>weekly</changefreq>
