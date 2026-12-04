@@ -35,12 +35,15 @@ class FormHandler {
         this.validateField(input);
       });
 
-      input.addEventListener('input', () => {
-        const errorElement = input.parentElement.querySelector('.form-error');
+      const clearErr = () => {
+        const container = input.closest('.form-group, .booking-consent-wrap') || input.parentElement;
+        const errorElement = container.querySelector('.form-error');
         if (errorElement) {
           errorElement.classList.remove('show');
         }
-      });
+      };
+      input.addEventListener('input', clearErr);
+      input.addEventListener('change', clearErr);
     });
   }
 
@@ -49,13 +52,19 @@ class FormHandler {
     const fieldName = field.name;
     let isValid = true;
     let errorMessage = '';
+    const container = field.closest('.form-group, .booking-consent-wrap') || field.parentElement;
 
-    const errorElement = field.parentElement.querySelector('.form-error');
+    const errorElement = container.querySelector('.form-error');
     if (errorElement) {
       errorElement.classList.remove('show');
     }
 
-    if (field.hasAttribute('required') && !value) {
+    if (field.type === 'checkbox') {
+      if (field.hasAttribute('required') && !field.checked) {
+        isValid = false;
+        errorMessage = 'Please confirm your consent before submitting.';
+      }
+    } else if (field.hasAttribute('required') && !value) {
       isValid = false;
       if (typeof i18n !== 'undefined') {
         errorMessage = i18n.t(`booking.validation.${fieldName}Required`);
@@ -92,7 +101,8 @@ class FormHandler {
   }
 
   showFieldError(field, message) {
-    const existingError = field.parentElement.querySelector('.form-error');
+    const container = field.closest('.form-group, .booking-consent-wrap') || field.parentElement;
+    const existingError = container.querySelector('.form-error');
     if (existingError) {
       existingError.remove();
     }
@@ -100,8 +110,10 @@ class FormHandler {
     const errorElement = document.createElement('div');
     errorElement.className = 'form-error show';
     errorElement.textContent = message;
-    field.parentElement.appendChild(errorElement);
-    field.style.borderColor = 'var(--color-error)';
+    container.appendChild(errorElement);
+    if (field.type !== 'checkbox') {
+      field.style.borderColor = 'var(--color-error)';
+    }
   }
 
   validateForm(form) {

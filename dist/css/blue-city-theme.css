@@ -8049,3 +8049,242 @@ body:has(.pricing-hero-wrap) .site-header .hamburger i {
   white-space: nowrap !important;
   border: 0 !important;
 }
+
+
+/* Booking Consent Checkbox & Data Notice */
+.booking-consent-wrap {
+  margin: 14px 0 16px;
+  padding: 12px 14px;
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+}
+
+.booking-consent-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 0.82rem;
+  line-height: 1.48;
+  color: #334155;
+  margin: 0;
+}
+
+.booking-consent-label input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  min-width: 17px;
+  margin-top: 2px;
+  accent-color: #1D4ED8;
+  cursor: pointer;
+}
+
+.booking-consent-label a {
+  color: #1D4ED8;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.booking-consent-label a:hover {
+  color: #0B3A8F;
+}
+
+.booking-data-note {
+  margin: 7px 0 0 27px;
+  font-size: 0.74rem;
+  line-height: 1.45;
+  color: #64748B;
+}
+
+.footer-legal-links {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.footer-legal-links a {
+  color: #CBD5E1;
+  text-decoration: none;
+  font-size: 0.82rem;
+  transition: color 0.2s ease;
+}
+
+.footer-legal-links a:hover {
+  color: #FFFFFF;
+  text-decoration: underline;
+}
+
+/* Legal Pages (Privacy Policy & Terms) */
+.legal-hero {
+  background: linear-gradient(135deg, #09255E 0%, #0B3A8F 55%, #1652B8 100%);
+  color: #FFFFFF;
+  padding: 120px 0 54px;
+}
+
+.legal-hero-eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #93C5FD;
+  margin-bottom: 10px;
+}
+
+.legal-hero h1 {
+  color: #FFFFFF;
+  font-size: clamp(1.9rem, 3.6vw, 2.7rem);
+  font-weight: 800;
+  margin: 0 0 12px;
+  line-height: 1.2;
+}
+
+.legal-hero p {
+  color: #DBEAFE;
+  font-size: 1rem;
+  max-width: 680px;
+  margin: 0 0 14px;
+  line-height: 1.6;
+}
+
+.legal-meta-line {
+  font-size: 0.85rem;
+  color: #BFDBFE;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.legal-body-section {
+  background: #F8FAFC;
+  padding: 46px 0 72px;
+}
+
+.legal-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.legal-sidebar {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  padding: 20px;
+  position: sticky;
+  top: 96px;
+}
+
+.legal-sidebar h2 {
+  font-size: 0.84rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #64748B;
+  margin: 0 0 12px;
+}
+
+.legal-toc {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.legal-toc a {
+  display: block;
+  font-size: 0.86rem;
+  color: #334155;
+  text-decoration: none;
+  padding: 5px 8px;
+  border-radius: 8px;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.legal-toc a:hover {
+  background: #EFF6FF;
+  color: #0B3A8F;
+}
+
+.legal-document {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 20px;
+  padding: 36px 40px;
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.04);
+}
+
+.legal-section {
+  padding-bottom: 24px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #F1F5F9;
+  scroll-margin-top: 96px;
+}
+
+.legal-section:last-child {
+  padding-bottom: 0;
+  margin-bottom: 0;
+  border-bottom: none;
+}
+
+.legal-section h2 {
+  font-size: 1.24rem;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0 0 10px;
+}
+
+.legal-section p,
+.legal-section li {
+  font-size: 0.96rem;
+  line-height: 1.72;
+  color: #334155;
+}
+
+.legal-section p {
+  margin: 0 0 12px;
+}
+
+.legal-section p:last-child {
+  margin-bottom: 0;
+}
+
+.legal-section ul {
+  margin: 8px 0 12px;
+  padding-left: 20px;
+}
+
+.legal-section li {
+  margin-bottom: 6px;
+}
+
+.legal-contact-card {
+  background: #F8FAFC;
+  border: 1px solid #DBEAFE;
+  border-left: 4px solid #1D4ED8;
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-top: 12px;
+}
+
+.legal-contact-card p {
+  margin-bottom: 6px;
+  font-size: 0.93rem;
+}
+
+@media (max-width: 900px) {
+  .legal-layout {
+    grid-template-columns: 1fr;
+  }
+  .legal-sidebar {
+    position: static;
+  }
+  .legal-document {
+    padding: 24px 20px;
+  }
+}

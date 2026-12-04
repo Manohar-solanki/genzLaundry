@@ -103,6 +103,7 @@
         const addressEl = document.getElementById('bookingAddress') || document.getElementById('address');
         const serviceEl = document.getElementById('bookingService') || document.getElementById('service');
         const dateEl = document.getElementById('bookingDate');
+        const consentEl = document.getElementById('bookingConsent');
 
         const name = nameEl ? nameEl.value.trim() : '';
         const phone = phoneEl ? phoneEl.value.trim() : '';
@@ -129,6 +130,11 @@
         if (!service) {
           alert('Please select a service.');
           if (serviceEl) serviceEl.focus();
+          return;
+        }
+        if (consentEl && !consentEl.checked) {
+          alert('Please agree to the Privacy Policy and Service Terms to continue.');
+          consentEl.focus();
           return;
         }
 
